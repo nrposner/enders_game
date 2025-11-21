@@ -1,0 +1,22 @@
+[package]
+name = "raster_drone"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[lib]
+name = "raster_drone"
+crate-type = ["cdylib"]
+
+[dependencies]
+bytemuck = "1.24.0"
+image = { version = "0.25.8", features = ["png"] }
+rfd = "0.15.4"
+egui = "0.27"
+egui-wgpu = "0.27"
+egui-winit = "0.27"
+pollster = "0.3"
+wgpu = "0.19.4"
+csv = "1.4.0"
+rand = "0.9.2"
+edge-detection = "0.3.0"
